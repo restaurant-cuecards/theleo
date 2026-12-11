@@ -1213,124 +1213,309 @@ const DRINKS = [
 // tannin(1=Very Soft → 5=Very Firm), sweetness(1=Bone Dry → 5=Sweet).
 const WINES = [
   {
-    "name": "A.J. Adam Spätburgunder Rosé", "price": 80, "category": "Sparkling", "grape": "Pinot Noir (Spätburgunder)", "full": "Germany, 2022",
+    "name": "A.J. Adam Spätburgunder Rosé",
+    "price": 80,
+    "category": "Sparkling",
+    "grape": "Pinot Noir (Spätburgunder)",
+    "full": "Germany, 2022",
     "profile": "Dry, delicate red berries, brioche, and a crisp mineral finish.",
     "pairing": "Hokkaido Scallop Ceviche, Crab Cake, or as a refreshing aperitif.",
-    "dials": { "body": 2, "acidity": 4, "tannin": 1, "sweetness": 1 }
+    "dials": {
+      "body": 2,
+      "acidity": 4,
+      "tannin": 1,
+      "sweetness": 1
+    }
   },
   {
-    "name": "Griesel & Compagnie Blanc de Blancs Brut", "price": 95, "category": "Sparkling", "grape": "Chardonnay", "full": "Germany, 2022",
+    "name": "Griesel & Compagnie Blanc de Blancs Brut",
+    "price": 95,
+    "category": "Sparkling",
+    "grape": "Chardonnay",
+    "full": "Germany, 2022",
     "profile": "100% Chardonnay. Crisp green apple, citrus, and a chalky minerality.",
     "pairing": "Hokkaido Scallop Ceviche, Crab Cake, or Fried Bao.",
-    "dials": { "body": 2, "acidity": 5, "tannin": 1, "sweetness": 1 }
+    "dials": {
+      "body": 2,
+      "acidity": 5,
+      "tannin": 1,
+      "sweetness": 1
+    }
   },
   {
-    "name": "Antica Vigna Prosecco Extra Dry", "price": 65, "category": "Sparkling", "grape": "Glera", "full": "Italy", "note": "[5OZ] 16",
-    "profile": "Green apple, pear, and white floral notes with a slightly off-dry finish.",
+    "name": "Antica Vigna Prosecco Extra Dry",
+    "price": 65,
+    "category": "Sparkling",
+    "grape": "Glera",
+    "full": "Veneto, Italy",
+    "note": "[5OZ] 16",
+    "profile": "Light-bodied, crisp, apricot, green apple, pear and white flowers; a touch of sweetness. Extra Dry is sweeter than Brut.",
     "pairing": "Bread Service, Fried Bao, or as an aperitif.",
-    "dials": { "body": 2, "acidity": 4, "tannin": 1, "sweetness": 3 }
+    "dials": {
+      "body": 2,
+      "acidity": 4,
+      "tannin": 1,
+      "sweetness": 3
+    }
   },
   {
-    "name": "Château Fleur Haut Gaussens Bordeaux Supérieur", "price": 30, "category": "Red", "grape": "Merlot-dominant Bordeaux blend", "full": "Bordeaux, France, 2019", "note": "[5OZ] 22 [8OZ] 30",
-    "profile": "Merlot dominant. Dark fruit, cedar, medium body, and smooth tannins.",
+    "name": "Château Fleur Haut Gaussens Bordeaux Supérieur",
+    "price": 30,
+    "category": "Red",
+    "grape": "Merlot-dominant Bordeaux blend",
+    "full": "Bordeaux, France, 2019",
+    "note": "[5OZ] 22 [8OZ] 30",
+    "profile": "House red. Merlot dominant; medium-bodied, blackberry, black fruit, cedar and a smooth finish.",
     "pairing": "Canadian Prime Lamb Rack, Bone-In Ibérico Pork Chop, or Grilled Mushrooms.",
-    "dials": { "body": 3, "acidity": 3, "tannin": 3, "sweetness": 1 }
+    "dials": {
+      "body": 3,
+      "acidity": 3,
+      "tannin": 3,
+      "sweetness": 1
+    }
   },
   {
-    "name": "Château l'Eden", "price": 90, "category": "Red", "grape": "Red Bordeaux blend", "full": "Bordeaux, France, 2018", "note": "[5OZ] 30 [8OZ] 40",
-    "profile": "Ripe plum, dark chocolate, and a smooth, velvety texture.",
+    "name": "Château l'Eden",
+    "price": 90,
+    "category": "Red",
+    "grape": "Red Bordeaux blend",
+    "full": "Médoc, Left Bank Bordeaux, France, 2018",
+    "note": "[5OZ] 30 [8OZ] 40",
+    "profile": "Full-bodied, cassis, dark cherry, ripe plum, dark chocolate and velvety texture. A good-value Bordeaux for rich, fatty steak.",
     "pairing": "Australian Striploin or Bone-In Prime Ribeye.",
-    "dials": { "body": 4, "acidity": 3, "tannin": 3, "sweetness": 1 }
+    "dials": {
+      "body": 4,
+      "acidity": 3,
+      "tannin": 3,
+      "sweetness": 1
+    }
   },
   {
-    "name": "Château Larruau", "price": 155, "category": "Red", "grape": "Red Bordeaux blend", "full": "Bordeaux, France, 2019",
-    "profile": "Dark cherry, tobacco, and structured tannins. Classic Bordeaux.",
+    "name": "Château Larruau",
+    "price": 155,
+    "category": "Red",
+    "grape": "Red Bordeaux blend",
+    "full": "Margaux, Left Bank Bordeaux, France, 2019",
+    "profile": "Expressive, full-bodied; cassis, cherry, pie crust and tobacco; firm tannins and a dry finish. Personal favourite from training.",
     "pairing": "Bone-In Prime Ribeye or the 55oz Tomahawk.",
-    "dials": { "body": 4, "acidity": 3, "tannin": 4, "sweetness": 1 }
+    "dials": {
+      "body": 4,
+      "acidity": 3,
+      "tannin": 4,
+      "sweetness": 1
+    }
   },
   {
-    "name": "Château Canon Croix Canon", "price": 185, "category": "Red", "grape": "Red Bordeaux blend", "full": "Bordeaux, France, 2018",
-    "profile": "Lush fruit, earthy undertones, and elegant, refined tannins.",
-    "pairing": "Canadian Prime Lamb Rack, Grilled Mushrooms, or Chicken Liver Parfait.",
-    "dials": { "body": 4, "acidity": 3, "tannin": 4, "sweetness": 1 }
+    "name": "Château Canon Croix Canon",
+    "price": 185,
+    "category": "Red",
+    "grape": "Merlot-dominant blend with Cabernet Franc",
+    "full": "Saint-Émilion, Right Bank Bordeaux, France, 2018",
+    "profile": "Full-bodied, lush dark fruit, earthy undertones, bright acidity, refined tannins and well-integrated alcohol.",
+    "pairing": "Canadian Prime Lamb Rack, Grilled Mushrooms, or Chicken Liver Parfait. Also steak.",
+    "dials": {
+      "body": 4,
+      "acidity": 3,
+      "tannin": 4,
+      "sweetness": 1
+    }
   },
   {
-    "name": "Gerard Julien Côte de Nuits-Villages", "price": 125, "category": "Red", "grape": "Pinot Noir", "full": "Burgundy, France, 2022",
-    "profile": "Pinot Noir. Red cherry, earthy forest floor, light tannins.",
+    "name": "Gerard Julien Côte de Nuits-Villages",
+    "price": 125,
+    "category": "Red",
+    "grape": "Pinot Noir",
+    "full": "Burgundy, France, 2022",
+    "profile": "Pinot Noir. Red cherry, earthy forest floor, light tannins. Training described a light-bodied Burgundy Pinot Noir; exact bottle and vineyard pending confirmation.",
     "pairing": "Chicken Liver Parfait, Grilled Mushrooms, or Grilled Sea Bream.",
-    "dials": { "body": 2, "acidity": 4, "tannin": 2, "sweetness": 1 }
+    "dials": {
+      "body": 2,
+      "acidity": 4,
+      "tannin": 2,
+      "sweetness": 1
+    }
   },
   {
-    "name": "Patrice Rion Nuits-Saint-Georges 1er Cru Clos des Argillières", "price": 245, "category": "Red", "grape": "Pinot Noir", "full": "Burgundy, France, 2014",
+    "name": "Patrice Rion Nuits-Saint-Georges 1er Cru Clos des Argillières",
+    "price": 245,
+    "category": "Red",
+    "grape": "Pinot Noir",
+    "full": "Burgundy, France, 2014",
     "profile": "Aged Pinot Noir. Mushroom, dark cherry, complex earthy notes.",
     "pairing": "Canadian Prime Lamb Rack, Grilled Mushrooms, or Bone-In Ibérico Pork Chop.",
-    "dials": { "body": 2, "acidity": 5, "tannin": 2, "sweetness": 1 }
+    "dials": {
+      "body": 2,
+      "acidity": 5,
+      "tannin": 2,
+      "sweetness": 1
+    }
   },
   {
-    "name": "Pierre Girardin Pommard 1er Cru Les Grands Épenots", "price": 300, "category": "Red", "grape": "Pinot Noir", "full": "Burgundy, France, 2023",
+    "name": "Pierre Girardin Pommard 1er Cru Les Grands Épenots",
+    "price": 300,
+    "category": "Red",
+    "grape": "Pinot Noir",
+    "full": "Burgundy, France, 2023",
     "profile": "Structured Pinot Noir. Dark fruit, firm tannins, but elegant.",
     "pairing": "Bone-In AAA Prime Ribeye or Canadian Prime Lamb Rack.",
-    "dials": { "body": 3, "acidity": 4, "tannin": 4, "sweetness": 1 }
+    "dials": {
+      "body": 3,
+      "acidity": 4,
+      "tannin": 4,
+      "sweetness": 1
+    }
   },
   {
-    "name": "Grotta del Ninfeo Amarone della Valpolicella", "price": 135, "category": "Red", "grape": "Corvina blend", "full": "Italy, 2020",
-    "profile": "Corvina blend. Dried fruit, rich, high alcohol, full-bodied.",
+    "name": "Grotta del Ninfeo Amarone della Valpolicella",
+    "price": 135,
+    "category": "Red",
+    "grape": "Corvina blend",
+    "full": "Valpolicella, Veneto, Italy, 2020",
+    "profile": "Full-bodied and dry, with a sweet-fruit impression: dried cherry, cacao, chocolate and balsamic notes. Rich, high alcohol; consider decanting.",
     "pairing": "Bone-In Prime Ribeye or 55oz Tomahawk.",
-    "dials": { "body": 5, "acidity": 3, "tannin": 3, "sweetness": 1 }
+    "dials": {
+      "body": 5,
+      "acidity": 3,
+      "tannin": 3,
+      "sweetness": 1
+    }
   },
   {
-    "name": "Salvano Barbaresco Riserva", "price": 175, "category": "Red", "grape": "Nebbiolo", "full": "Italy, 2018",
-    "profile": "Nebbiolo. Tar, roses, red cherry, and high tannins.",
+    "name": "Salvano Barbaresco Riserva",
+    "price": 175,
+    "category": "Red",
+    "grape": "Nebbiolo",
+    "full": "Piemonte, Italy, 2018",
+    "profile": "Nebbiolo: roses, tar, red cherry and firm tannins. Elegant and comparatively softer and more approachable than our Barolo.",
     "pairing": "Lamb Rack or Bone-In Prime Ribeye.",
-    "dials": { "body": 3, "acidity": 5, "tannin": 5, "sweetness": 1 }
+    "dials": {
+      "body": 3,
+      "acidity": 5,
+      "tannin": 4,
+      "sweetness": 1
+    }
   },
   {
-    "name": "Cascina Adelaide Barolo Riserva Per Elen", "price": 260, "category": "Red", "grape": "Nebbiolo", "full": "Italy, 2015",
-    "profile": "Nebbiolo. Intense tar and roses, powerful tannins, long finish.",
+    "name": "Cascina Adelaide Barolo Riserva Per Elen",
+    "price": 260,
+    "category": "Red",
+    "grape": "Nebbiolo",
+    "full": "Piemonte, Italy, 2015",
+    "profile": "Full-bodied Nebbiolo: intense tar, roses, spice and tobacco; powerful tannins and a long, dry finish.",
     "pairing": "The richest cuts of beef (Ribeye, Tomahawk).",
-    "dials": { "body": 4, "acidity": 5, "tannin": 5, "sweetness": 1 }
+    "dials": {
+      "body": 4,
+      "acidity": 5,
+      "tannin": 5,
+      "sweetness": 1
+    }
   },
   {
-    "name": "Joseph Castan La Bourgade Chardonnay", "price": 20, "category": "White", "grape": "Chardonnay", "full": "France, 2025", "note": "[5OZ] 16 [8OZ] 20",
-    "profile": "Crisp, green apple, pear, and a clean finish.",
+    "name": "Joseph Castan La Bourgade Chardonnay",
+    "price": 20,
+    "category": "White",
+    "grape": "Chardonnay",
+    "full": "France, 2025",
+    "note": "[5OZ] 16 [8OZ] 20",
+    "profile": "Crisp, green apple, pear, and a clean finish. Training notes (bottle match pending): round, medium-bodied, banana, vanilla, caramel and butterscotch; perceived slight sweetness. Confirm oak treatment and residual sugar.",
     "pairing": "Hokkaido Scallop Ceviche, Grilled Sea Bream, or The Leo Caesar.",
-    "dials": { "body": 2, "acidity": 4, "tannin": 1, "sweetness": 1 }
+    "dials": {
+      "body": 2,
+      "acidity": 4,
+      "tannin": 1,
+      "sweetness": 1
+    }
   },
   {
-    "name": "The Grange of Prince Edward County Estate Series Chardonnay", "price": 80, "category": "White", "grape": "Chardonnay", "full": "Canada, 2025", "note": "[5OZ] 25 [8OZ] 30",
+    "name": "The Grange of Prince Edward County Estate Series Chardonnay",
+    "price": 80,
+    "category": "White",
+    "grape": "Chardonnay",
+    "full": "Canada, 2025",
+    "note": "[5OZ] 25 [8OZ] 30",
     "profile": "Cool climate Chardonnay. Mineral-driven, crisp green apple, citrus.",
     "pairing": "Grilled Sea Bream, Scallops, or Lobster.",
-    "dials": { "body": 3, "acidity": 4, "tannin": 1, "sweetness": 1 }
+    "dials": {
+      "body": 3,
+      "acidity": 4,
+      "tannin": 1,
+      "sweetness": 1
+    }
   },
   {
-    "name": "Gautheron d'Anost Bouzeron Les Loueres Aligoté", "price": 110, "category": "White", "grape": "Aligoté", "full": "France, 2023",
+    "name": "Gautheron d'Anost Bouzeron Les Loueres Aligoté",
+    "price": 110,
+    "category": "White",
+    "grape": "Aligoté",
+    "full": "France, 2023",
     "profile": "Crisp, high acid, citrus, and a distinct mineral edge.",
     "pairing": "Hokkaido Scallop Ceviche, The Leo Caesar, or Grilled Sea Bream.",
-    "dials": { "body": 2, "acidity": 5, "tannin": 1, "sweetness": 1 }
+    "dials": {
+      "body": 2,
+      "acidity": 5,
+      "tannin": 1,
+      "sweetness": 1
+    }
   },
   {
-    "name": "Clement Lavallée Chablis Chante Merle", "price": 120, "category": "White", "grape": "Chardonnay", "full": "France, 2021",
+    "name": "Clement Lavallée Chablis Chante Merle",
+    "price": 120,
+    "category": "White",
+    "grape": "Chardonnay",
+    "full": "France, 2021",
     "profile": "Unoaked Chardonnay. Steely, oyster shell, green apple, flinty.",
     "pairing": "Grilled Sea Bream, Nova Scotia Lobster, or Hokkaido Scallop Ceviche.",
-    "dials": { "body": 2, "acidity": 5, "tannin": 1, "sweetness": 1 }
+    "dials": {
+      "body": 2,
+      "acidity": 5,
+      "tannin": 1,
+      "sweetness": 1
+    }
   },
   {
-    "name": "Armand Heitz Meursault", "price": 230, "category": "White", "grape": "Chardonnay", "full": "France, 2023",
+    "name": "Armand Heitz Meursault",
+    "price": 230,
+    "category": "White",
+    "grape": "Chardonnay",
+    "full": "France, 2023",
     "profile": "Oaked Chardonnay. Rich, hazelnut, butter, golden apple, long finish.",
     "pairing": "Lobster Pao Fan, Crab Cake, or rich seafood.",
-    "dials": { "body": 4, "acidity": 3, "tannin": 1, "sweetness": 1 }
+    "dials": {
+      "body": 4,
+      "acidity": 3,
+      "tannin": 1,
+      "sweetness": 1
+    }
   },
   {
-    "name": "Schloss Lieser SL Riesling Feinherb", "price": 90, "category": "Riesling", "grape": "Riesling", "full": "Germany, 2023",
+    "name": "Schloss Lieser SL Riesling Feinherb",
+    "price": 90,
+    "category": "Riesling",
+    "grape": "Riesling",
+    "full": "Germany, 2023",
     "profile": "Off-dry. Slate, green apple, lime, and subtle petrol notes.",
     "pairing": "Typhoon Shelter Eggplant, Chinatown Style Lobster, or Sichuan Mala Crab.",
-    "dials": { "body": 2, "acidity": 5, "tannin": 1, "sweetness": 3 }
+    "dials": {
+      "body": 2,
+      "acidity": 5,
+      "tannin": 1,
+      "sweetness": 3
+    }
   },
   {
-    "name": "Plan B O.D Riesling", "price": 80, "category": "Riesling", "grape": "Riesling", "full": "Australia, 2023",
-    "profile": "Bone dry. Lime, high acid, and distinct mineral notes.",
-    "pairing": "The Leo Caesar, Typhoon Shelter Eggplant, or Singapore Chili Lobster.",
-    "dials": { "body": 2, "acidity": 5, "tannin": 1, "sweetness": 1 }
+    "name": "Plan B O.D Riesling",
+    "price": 80,
+    "category": "Riesling",
+    "grape": "Riesling",
+    "full": "Frankland River, Western Australia, 2023",
+    "profile": "Light-bodied, off-dry, high acidity, lime, pronounced mineral and petrol notes.",
+    "pairing": "The Leo Caesar, Typhoon Shelter Eggplant, or Singapore Chili Lobster. Also oysters, Hokkaido Scallop Ceviche and other shellfish.",
+    "dials": {
+      "body": 2,
+      "acidity": 5,
+      "tannin": 1,
+      "sweetness": 3
+    }
   }
 ];
 
@@ -1465,30 +1650,300 @@ const DRINK_QUIZ = [
 ];
 
 const WINE_QUIZ = [
-  { "section": "Region", "q": "What region is the A.J. Adam Spätburgunder Rosé from?", "a": "Germany", "context": "2022 · Sparkling · $80" },
-  { "section": "Region", "q": "What region is the Château l'Eden from?", "a": "Bordeaux, France", "context": "2018 · Red · $90" },
-  { "section": "Region", "q": "What region is the Armand Heitz Meursault from?", "a": "France", "context": "2023 · White · $230" },
-  { "section": "Grape", "q": "What grape is used in the A.J. Adam Spätburgunder Rosé?", "a": "Pinot Noir (Spätburgunder)", "context": "Germany, 2022" },
-  { "section": "Grape", "q": "What grape is used in the Griesel & Compagnie Blanc de Blancs?", "a": "Chardonnay", "context": "Germany, 2022" },
-  { "section": "Grape", "q": "What grape is used in the Salvano Barbaresco Riserva?", "a": "Nebbiolo", "context": "Italy, 2018" },
-  { "section": "Grape", "q": "What grape is used in the Clement Lavallée Chablis?", "a": "Chardonnay", "context": "France, 2021" },
-  { "section": "Profiles", "q": "What is the tasting profile of the Château Fleur Haut Gaussens Bordeaux?", "a": "Dark fruit, cedar, medium body, smooth tannins.", "context": "Bordeaux, 2019 · $30" },
-  { "section": "Profiles", "q": "What is the tasting profile of the Grotta del Ninfeo Amarone?", "a": "Dried fruit, rich, high alcohol, full-bodied.", "context": "Italy, 2020 · $135" },
-  { "section": "Profiles", "q": "What is the tasting profile of the Patrice Rion Nuits-Saint-Georges 1er Cru?", "a": "Aged Pinot Noir. Mushroom, dark cherry, complex earthy notes.", "context": "Burgundy, 2014 · $245" },
-  { "section": "Profiles", "q": "What is the tasting profile of the Armand Heitz Meursault?", "a": "Oaked Chardonnay. Rich, hazelnut, butter, golden apple, long finish.", "context": "France, 2023 · $230" },
-  { "section": "Profiles", "q": "What is the tasting profile of the Schloss Lieser Riesling Feinherb?", "a": "Off-dry. Slate, green apple, lime, and subtle petrol notes.", "context": "Germany, 2023 · $90" },
-  { "section": "Pairings", "q": "What pairs with the Château Fleur Haut Gaussens Bordeaux?", "a": "Canadian Prime Lamb Rack, Bone-In Ibérico Pork Chop, or Grilled Mushrooms.", "context": "Bordeaux, 2019" },
-  { "section": "Pairings", "q": "What pairs with the Château l'Eden?", "a": "Australian Striploin or Bone-In Prime Ribeye.", "context": "Bordeaux, 2018" },
-  { "section": "Pairings", "q": "What pairs with the Cascina Adelaide Barolo Riserva?", "a": "The richest cuts of beef (Ribeye, Tomahawk).", "context": "Italy, 2015" },
-  { "section": "Pairings", "q": "What pairs with the Clement Lavallée Chablis?", "a": "Grilled Sea Bream, Nova Scotia Lobster, or Hokkaido Scallop Ceviche.", "context": "France, 2021" },
-  { "section": "Pairings", "q": "What pairs with the Armand Heitz Meursault?", "a": "Lobster Pao Fan, Crab Cake, or rich seafood.", "context": "France, 2023" },
-  { "section": "Pairings", "q": "What pairs with the Plan B O.D Riesling?", "a": "The Leo Caesar, Typhoon Shelter Eggplant, or Singapore Chili Lobster.", "context": "Australia, 2023" },
-  { "section": "Prices", "q": "How much is the Griesel & Compagnie Blanc de Blancs Brut?", "a": "$95", "context": "Sparkling, Germany" },
-  { "section": "Prices", "q": "How much is the Antica Vigna Prosecco Extra Dry?", "a": "$65", "context": "Sparkling, Italy" },
-  { "section": "Prices", "q": "How much is the Château Canon Croix Canon?", "a": "$185", "context": "Red, Bordeaux" },
-  { "section": "Prices", "q": "How much is the Pierre Girardin Pommard 1er Cru?", "a": "$300", "context": "Red, Burgundy" },
-  { "section": "Prices", "q": "How much is the Joseph Castan La Bourgade Chardonnay?", "a": "$20", "context": "White, France" },
-  { "section": "Prices", "q": "How much is the Schloss Lieser SL Riesling Feinherb?", "a": "$90", "context": "Riesling, Germany" }
+  {
+    "section": "Region",
+    "q": "What region is the A.J. Adam Spätburgunder Rosé from?",
+    "a": "Germany",
+    "context": "2022 · Sparkling · $80"
+  },
+  {
+    "section": "Region",
+    "q": "What region is the Château l'Eden from?",
+    "a": "Médoc, Left Bank Bordeaux, France.",
+    "context": "2018 · Red · $90"
+  },
+  {
+    "section": "Region",
+    "q": "What region is the Armand Heitz Meursault from?",
+    "a": "France",
+    "context": "2023 · White · $230"
+  },
+  {
+    "section": "Grape",
+    "q": "What grape is used in the A.J. Adam Spätburgunder Rosé?",
+    "a": "Pinot Noir (Spätburgunder)",
+    "context": "Germany, 2022"
+  },
+  {
+    "section": "Grape",
+    "q": "What grape is used in the Griesel & Compagnie Blanc de Blancs?",
+    "a": "Chardonnay",
+    "context": "Germany, 2022"
+  },
+  {
+    "section": "Grape",
+    "q": "What grape is used in the Salvano Barbaresco Riserva?",
+    "a": "Nebbiolo",
+    "context": "Italy, 2018"
+  },
+  {
+    "section": "Grape",
+    "q": "What grape is used in the Clement Lavallée Chablis?",
+    "a": "Chardonnay",
+    "context": "France, 2021"
+  },
+  {
+    "section": "Profiles",
+    "q": "What is the tasting profile of the Château Fleur Haut Gaussens Bordeaux?",
+    "a": "Medium-bodied, blackberry, black fruit, cedar and smooth finish.",
+    "context": "Bordeaux, 2019 · $30"
+  },
+  {
+    "section": "Profiles",
+    "q": "What is the tasting profile of the Grotta del Ninfeo Amarone?",
+    "a": "Full-bodied, dry; dried cherry, cacao, chocolate, balsamic and high alcohol.",
+    "context": "Italy, 2020 · $135"
+  },
+  {
+    "section": "Profiles",
+    "q": "What is the tasting profile of the Patrice Rion Nuits-Saint-Georges 1er Cru?",
+    "a": "Aged Pinot Noir. Mushroom, dark cherry, complex earthy notes.",
+    "context": "Burgundy, 2014 · $245"
+  },
+  {
+    "section": "Profiles",
+    "q": "What is the tasting profile of the Armand Heitz Meursault?",
+    "a": "Oaked Chardonnay. Rich, hazelnut, butter, golden apple, long finish.",
+    "context": "France, 2023 · $230"
+  },
+  {
+    "section": "Profiles",
+    "q": "What is the tasting profile of the Schloss Lieser Riesling Feinherb?",
+    "a": "Off-dry. Slate, green apple, lime, and subtle petrol notes.",
+    "context": "Germany, 2023 · $90"
+  },
+  {
+    "section": "Pairings",
+    "q": "What pairs with the Château Fleur Haut Gaussens Bordeaux?",
+    "a": "Canadian Prime Lamb Rack, Bone-In Ibérico Pork Chop, or Grilled Mushrooms.",
+    "context": "Bordeaux, 2019"
+  },
+  {
+    "section": "Pairings",
+    "q": "What pairs with the Château l'Eden?",
+    "a": "Australian Striploin or Bone-In Prime Ribeye.",
+    "context": "Bordeaux, 2018"
+  },
+  {
+    "section": "Pairings",
+    "q": "What pairs with the Cascina Adelaide Barolo Riserva?",
+    "a": "The richest cuts of beef (Ribeye, Tomahawk).",
+    "context": "Italy, 2015"
+  },
+  {
+    "section": "Pairings",
+    "q": "What pairs with the Clement Lavallée Chablis?",
+    "a": "Grilled Sea Bream, Nova Scotia Lobster, or Hokkaido Scallop Ceviche.",
+    "context": "France, 2021"
+  },
+  {
+    "section": "Pairings",
+    "q": "What pairs with the Armand Heitz Meursault?",
+    "a": "Lobster Pao Fan, Crab Cake, or rich seafood.",
+    "context": "France, 2023"
+  },
+  {
+    "section": "Pairings",
+    "q": "What pairs with the Plan B O.D Riesling?",
+    "a": "The Leo Caesar, Typhoon Shelter Eggplant, or Singapore Chili Lobster. Also oysters, scallop ceviche and shellfish.",
+    "context": "Australia, 2023"
+  },
+  {
+    "section": "Prices",
+    "q": "How much is the Griesel & Compagnie Blanc de Blancs Brut?",
+    "a": "$95",
+    "context": "Sparkling, Germany"
+  },
+  {
+    "section": "Prices",
+    "q": "How much is the Antica Vigna Prosecco Extra Dry?",
+    "a": "$65",
+    "context": "Sparkling, Italy"
+  },
+  {
+    "section": "Prices",
+    "q": "How much is the Château Canon Croix Canon?",
+    "a": "$185",
+    "context": "Red, Bordeaux"
+  },
+  {
+    "section": "Prices",
+    "q": "How much is the Pierre Girardin Pommard 1er Cru?",
+    "a": "$300",
+    "context": "Red, Burgundy"
+  },
+  {
+    "section": "Prices",
+    "q": "How much is the Joseph Castan La Bourgade Chardonnay?",
+    "a": "$20",
+    "context": "White, France"
+  },
+  {
+    "section": "Prices",
+    "q": "How much is the Schloss Lieser SL Riesling Feinherb?",
+    "a": "$90",
+    "context": "Riesling, Germany"
+  },
+  {
+    "section": "Theory",
+    "q": "Sparkling wine sweetness scale (driest to sweetest)?",
+    "a": "Brut Nature: 0–3 g/L<br>Extra Brut: 0–6 g/L<br>Brut: under 12 g/L<br>Extra Dry: 12–17 g/L<br>Dry / Sec: 17–32 g/L<br>Demi-Sec: 32–50 g/L<br>Doux: over 50 g/L",
+    "context": "Residual sugar · EU sparkling terminology"
+  },
+  {
+    "section": "Theory",
+    "q": "Which is sweeter: Brut or Extra Dry?",
+    "a": "Extra Dry.",
+    "context": "Sparkling"
+  },
+  {
+    "section": "Theory",
+    "q": "What does bone dry mean?",
+    "a": "Virtually no residual sugar.",
+    "context": "Sweetness"
+  },
+  {
+    "section": "Theory",
+    "q": "What does O.D. mean on Plan B Riesling?",
+    "a": "Off Dry.",
+    "context": "Riesling"
+  },
+  {
+    "section": "Theory",
+    "q": "Where is Plan B O.D. Riesling from?",
+    "a": "Frankland River, Western Australia.",
+    "context": "Region"
+  },
+  {
+    "section": "Theory",
+    "q": "Which grape is known for petrol aromas?",
+    "a": "Riesling.",
+    "context": "Aromas"
+  },
+  {
+    "section": "Theory",
+    "q": "Which grape generally dominates Left Bank Bordeaux?",
+    "a": "Cabernet Sauvignon.",
+    "context": "Bordeaux"
+  },
+  {
+    "section": "Theory",
+    "q": "Which grape generally dominates Right Bank Bordeaux?",
+    "a": "Merlot.",
+    "context": "Bordeaux"
+  },
+  {
+    "section": "Theory",
+    "q": "Which bank is Margaux on?",
+    "a": "Left Bank.",
+    "context": "Bordeaux"
+  },
+  {
+    "section": "Theory",
+    "q": "Which bank is Saint-Émilion on?",
+    "a": "Right Bank.",
+    "context": "Bordeaux"
+  },
+  {
+    "section": "Theory",
+    "q": "Which bank is Médoc on?",
+    "a": "Left Bank.",
+    "context": "Bordeaux"
+  },
+  {
+    "section": "Theory",
+    "q": "Where is Pétrus from?",
+    "a": "Pomerol, Right Bank Bordeaux.",
+    "context": "Bordeaux"
+  },
+  {
+    "section": "Theory",
+    "q": "Is a second growth the same as a second wine?",
+    "a": "No. A growth is an estate classification; a second wine is a separate bottling.",
+    "context": "1855 classification"
+  },
+  {
+    "section": "Theory",
+    "q": "How many first-growth red wine estates are in the current 1855 classification?",
+    "a": "Five.",
+    "context": "Bordeaux"
+  },
+  {
+    "section": "Theory",
+    "q": "What grape is used in both Barolo and Barbaresco?",
+    "a": "Nebbiolo.",
+    "context": "Italy"
+  },
+  {
+    "section": "Theory",
+    "q": "Where are Barolo and Barbaresco produced?",
+    "a": "Piemonte, Italy.",
+    "context": "Italy"
+  },
+  {
+    "section": "Theory",
+    "q": "What does DOCG stand for?",
+    "a": "Denominazione di Origine Controllata e Garantita.",
+    "context": "Italy"
+  },
+  {
+    "section": "Theory",
+    "q": "What is appassimento?",
+    "a": "Drying grapes before fermentation to concentrate sugars and flavours.",
+    "context": "Amarone"
+  },
+  {
+    "section": "Theory",
+    "q": "Why can dry Amarone taste sweet?",
+    "a": "Concentrated ripe fruit and alcohol can create a sweet impression.",
+    "context": "Amarone"
+  },
+  {
+    "section": "Theory",
+    "q": "Why do tannins feel drying?",
+    "a": "They interact with saliva proteins, reducing lubrication.",
+    "context": "Structure"
+  },
+  {
+    "section": "Theory",
+    "q": "What are the two main purposes of decanting?",
+    "a": "Aeration and separating sediment.",
+    "context": "Service"
+  },
+  {
+    "section": "Theory",
+    "q": "What is our training procedure for decanting?",
+    "a": "Pour slowly, swirl to aerate if appropriate, rest 10–15 minutes. Handle older wines gently.",
+    "context": "Service"
+  },
+  {
+    "section": "Theory",
+    "q": "Which Italian red from our tasting was more approachable than Barolo?",
+    "a": "Salvano Barbaresco Riserva.",
+    "context": "Training"
+  },
+  {
+    "section": "Theory",
+    "q": "Which of our Italian reds has rich dried-fruit and cacao notes?",
+    "a": "Grotta del Ninfeo Amarone.",
+    "context": "Training"
+  },
+  {
+    "section": "Theory",
+    "q": "Which Bordeaux did training highlight for value?",
+    "a": "Château l’Eden.",
+    "context": "Training"
+  }
 ];
 
 const DIAL_LABELS = {
@@ -1911,7 +2366,7 @@ function renderQuiz(id, data) {
 
   document.getElementById(id+'-back').innerHTML = `
     <div class="section-tag">Answer</div>
-    <div class="quiz-a">${c.a}</div>
+    <div class="quiz-a" ${c.q.startsWith("Sparkling wine sweetness scale") ? 'style="font-size:20px;line-height:1.55;display:block;text-align:left;"' : ""}>${c.a}</div>
     ${c.context ? `<div class="quiz-context-back">${c.context}</div>` : ''}`;
 }
 
@@ -2055,7 +2510,7 @@ initDeck('wine', WINES, ['Sparkling','Red','White','Riesling']);
 
 initDeck('foodq', FOOD_QUIZ, ['Pitch','Components','Details','Service','Standards','Allergens']);
 initDeck('drinkq', DRINK_QUIZ, ['Ingredients','Style','Mocktails & More']);
-initDeck('wineq', WINE_QUIZ, ['Region','Grape','Profiles','Pairings','Prices']);
+initDeck('wineq', WINE_QUIZ, ['Region','Grape','Profiles','Pairings','Prices','Theory']);
 
 srInit('menu', DISHES.length);
 srInit('grill', GRILL.length);
